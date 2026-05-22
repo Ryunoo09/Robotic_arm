@@ -1,0 +1,6 @@
+{
+  "name": "ARM Robot Controller",
+  "description": "High-fidelity industrial neon dashboard for controlling a 4-servo SG90 ARM Robot via ESP32 WebSockets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
